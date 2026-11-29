@@ -2137,6 +2137,22 @@
     "max_hr": 181.0,
     "relative_effort": 23.0,
     "calories": null,
-    "kudos_count": 5
+    "kudos_count": 6
+  },
+  {
+    "id": "21162445675",
+    "name": "Turin city half marathon",
+    "sport_type": "Run",
+    "start_local": "2026-11-29T08:31:41",
+    "distance": 21219.0,
+    "moving_time": 5796,
+    "elevation_gain": 62.8,
+    "avg_speed": 3.661,
+    "avg_cadence": 163.4,
+    "avg_hr": 178.9,
+    "max_hr": 187.0,
+    "relative_effort": 177.0,
+    "calories": null,
+    "kudos_count": 14
   }
 ]
