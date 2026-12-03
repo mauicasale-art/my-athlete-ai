@@ -2169,6 +2169,22 @@
     "max_hr": 170.0,
     "relative_effort": 27.0,
     "calories": null,
+    "kudos_count": 6
+  },
+  {
+    "id": "21204005923",
+    "name": "Corsa pomeridiana",
+    "sport_type": "Run",
+    "start_local": "2026-12-02T16:57:02",
+    "distance": 8517.6,
+    "moving_time": 2891,
+    "elevation_gain": 16.0,
+    "avg_speed": 2.946,
+    "avg_cadence": 157.0,
+    "avg_hr": 161.1,
+    "max_hr": 168.0,
+    "relative_effort": 37.0,
+    "calories": null,
     "kudos_count": 4
   }
 ]
