@@ -2202,5 +2202,21 @@
     "relative_effort": 68.0,
     "calories": null,
     "kudos_count": 2
+  },
+  {
+    "id": "21251463697",
+    "name": "Allenamento con i pesi pomeridiano",
+    "sport_type": "WeightTraining",
+    "start_local": "2026-12-06T15:55:10",
+    "distance": 0.0,
+    "moving_time": 1332,
+    "elevation_gain": 0,
+    "avg_speed": 0.0,
+    "avg_cadence": null,
+    "avg_hr": 136.0,
+    "max_hr": 154.0,
+    "relative_effort": 4.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
