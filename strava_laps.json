@@ -10314,5 +10314,77 @@
       "dist_m": 551,
       "elapsed_s": 167
     }
+  ],
+  "21258485561": [
+    {
+      "pace_s": 329,
+      "cadence_spm": 160,
+      "hr": 159.2,
+      "dist_m": 1000,
+      "elapsed_s": 351
+    },
+    {
+      "pace_s": 339,
+      "cadence_spm": 160,
+      "hr": 164.4,
+      "dist_m": 1000,
+      "elapsed_s": 340
+    },
+    {
+      "pace_s": 345,
+      "cadence_spm": 160,
+      "hr": 162.0,
+      "dist_m": 1000,
+      "elapsed_s": 421
+    },
+    {
+      "pace_s": 342,
+      "cadence_spm": 160,
+      "hr": 162.8,
+      "dist_m": 1000,
+      "elapsed_s": 342
+    },
+    {
+      "pace_s": 340,
+      "cadence_spm": 161,
+      "hr": 162.5,
+      "dist_m": 1000,
+      "elapsed_s": 340
+    },
+    {
+      "pace_s": 342,
+      "cadence_spm": 160,
+      "hr": 163.3,
+      "dist_m": 1000,
+      "elapsed_s": 342
+    },
+    {
+      "pace_s": 338,
+      "cadence_spm": 160,
+      "hr": 162.7,
+      "dist_m": 1000,
+      "elapsed_s": 338
+    },
+    {
+      "pace_s": 332,
+      "cadence_spm": 162,
+      "hr": 164.6,
+      "dist_m": 1000,
+      "elapsed_s": 332
+    },
+    {
+      "pace_s": 326,
+      "cadence_spm": 165,
+      "hr": 165.4,
+      "dist_m": 899,
+      "elapsed_s": 293
+    },
+    {
+      "pace_s": 319,
+      "cadence_spm": 164,
+      "hr": 166.4,
+      "dist_m": 501,
+      "elapsed_s": 160
+    }
   ]
 }

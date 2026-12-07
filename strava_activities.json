@@ -2218,5 +2218,53 @@
     "relative_effort": 4.0,
     "calories": null,
     "kudos_count": 0
+  },
+  {
+    "id": "21258485561",
+    "name": "Corsa mattutina",
+    "sport_type": "Run",
+    "start_local": "2026-12-07T10:03:58",
+    "distance": 9400.1,
+    "moving_time": 3160,
+    "elevation_gain": 24.0,
+    "avg_speed": 2.975,
+    "avg_cadence": 161.0,
+    "avg_hr": 163.1,
+    "max_hr": 170.0,
+    "relative_effort": 50.0,
+    "calories": null,
+    "kudos_count": 0
+  },
+  {
+    "id": "21258941467",
+    "name": "Core e Mobility",
+    "sport_type": "Workout",
+    "start_local": "2026-12-07T11:25:31",
+    "distance": 0.0,
+    "moving_time": 1432,
+    "elevation_gain": 0,
+    "avg_speed": 0.0,
+    "avg_cadence": null,
+    "avg_hr": 105.0,
+    "max_hr": 129.0,
+    "relative_effort": 3.0,
+    "calories": null,
+    "kudos_count": 0
+  },
+  {
+    "id": "21262303201",
+    "name": "Allenamento con i pesi pomeridiano",
+    "sport_type": "WeightTraining",
+    "start_local": "2026-12-07T16:59:31",
+    "distance": 0.0,
+    "moving_time": 881,
+    "elevation_gain": 0,
+    "avg_speed": 0.0,
+    "avg_cadence": null,
+    "avg_hr": 118.8,
+    "max_hr": 157.0,
+    "relative_effort": 2.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
