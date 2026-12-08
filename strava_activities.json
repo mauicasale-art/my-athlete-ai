@@ -2233,7 +2233,7 @@
     "max_hr": 170.0,
     "relative_effort": 50.0,
     "calories": null,
-    "kudos_count": 0
+    "kudos_count": 2
   },
   {
     "id": "21258941467",
@@ -2253,7 +2253,7 @@
   },
   {
     "id": "21262303201",
-    "name": "Allenamento con i pesi pomeridiano",
+    "name": "Allenamento corpo libero pomeridiano",
     "sport_type": "WeightTraining",
     "start_local": "2026-12-07T16:59:31",
     "distance": 0.0,
