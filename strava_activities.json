@@ -2201,7 +2201,7 @@
     "max_hr": 179.0,
     "relative_effort": 68.0,
     "calories": null,
-    "kudos_count": 3
+    "kudos_count": 4
   },
   {
     "id": "21251463697",
@@ -2217,7 +2217,7 @@
     "max_hr": 154.0,
     "relative_effort": 4.0,
     "calories": null,
-    "kudos_count": 0
+    "kudos_count": 2
   },
   {
     "id": "21258485561",
@@ -2249,7 +2249,7 @@
     "max_hr": 129.0,
     "relative_effort": 3.0,
     "calories": null,
-    "kudos_count": 0
+    "kudos_count": 1
   },
   {
     "id": "21262303201",
@@ -2281,6 +2281,6 @@
     "max_hr": 174.0,
     "relative_effort": 45.0,
     "calories": null,
-    "kudos_count": 3
+    "kudos_count": 6
   }
 ]
