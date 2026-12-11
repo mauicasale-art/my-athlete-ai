@@ -2282,5 +2282,37 @@
     "relative_effort": 45.0,
     "calories": null,
     "kudos_count": 7
+  },
+  {
+    "id": "21294809450",
+    "name": "Camminata Carletta 🐾",
+    "sport_type": "Walk",
+    "start_local": "2026-12-10T09:42:15",
+    "distance": 2518.6,
+    "moving_time": 2042,
+    "elevation_gain": 24.0,
+    "avg_speed": 1.233,
+    "avg_cadence": 109.0,
+    "avg_hr": 88.3,
+    "max_hr": 113.0,
+    "relative_effort": 3.0,
+    "calories": null,
+    "kudos_count": 2
+  },
+  {
+    "id": "21299280744",
+    "name": "Corsa pomeridiana - Q1",
+    "sport_type": "Run",
+    "start_local": "2026-12-10T17:12:07",
+    "distance": 10823.6,
+    "moving_time": 3582,
+    "elevation_gain": 21.0,
+    "avg_speed": 3.022,
+    "avg_cadence": 159.4,
+    "avg_hr": 166.3,
+    "max_hr": 178.0,
+    "relative_effort": 71.0,
+    "calories": null,
+    "kudos_count": 4
   }
 ]
