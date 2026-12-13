@@ -2313,6 +2313,22 @@
     "max_hr": 178.0,
     "relative_effort": 71.0,
     "calories": null,
-    "kudos_count": 6
+    "kudos_count": 7
+  },
+  {
+    "id": "21318482918",
+    "name": "Corsa dell'ora di pranzo",
+    "sport_type": "Run",
+    "start_local": "2026-12-12T11:17:54",
+    "distance": 15256.8,
+    "moving_time": 5275,
+    "elevation_gain": 28.0,
+    "avg_speed": 2.892,
+    "avg_cadence": 156.8,
+    "avg_hr": 161.8,
+    "max_hr": 170.0,
+    "relative_effort": 72.0,
+    "calories": null,
+    "kudos_count": 5
   }
 ]
