@@ -2362,5 +2362,37 @@
     "relative_effort": 6.0,
     "calories": null,
     "kudos_count": 3
+  },
+  {
+    "id": "21351647676",
+    "name": "Camminata Carletta 🐾",
+    "sport_type": "Walk",
+    "start_local": "2026-12-15T09:59:06",
+    "distance": 2130.4,
+    "moving_time": 1320,
+    "elevation_gain": 7.0,
+    "avg_speed": 1.614,
+    "avg_cadence": 119.0,
+    "avg_hr": 99.2,
+    "max_hr": 122.0,
+    "relative_effort": 2.0,
+    "calories": null,
+    "kudos_count": 1
+  },
+  {
+    "id": "21352663660",
+    "name": "Corsa dell'ora di pranzo",
+    "sport_type": "Run",
+    "start_local": "2026-12-15T11:30:19",
+    "distance": 11582.5,
+    "moving_time": 3778,
+    "elevation_gain": 22.0,
+    "avg_speed": 3.066,
+    "avg_cadence": 157.6,
+    "avg_hr": 160.7,
+    "max_hr": 182.0,
+    "relative_effort": 47.0,
+    "calories": null,
+    "kudos_count": 3
   }
 ]
