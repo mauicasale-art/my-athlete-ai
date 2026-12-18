@@ -2394,5 +2394,21 @@
     "relative_effort": 47.0,
     "calories": null,
     "kudos_count": 3
+  },
+  {
+    "id": "21386406304",
+    "name": "Corsa mattutina - Q2.2 R",
+    "sport_type": "Run",
+    "start_local": "2026-12-18T10:34:10",
+    "distance": 10709.7,
+    "moving_time": 3812,
+    "elevation_gain": 21.0,
+    "avg_speed": 2.809,
+    "avg_cadence": 152.0,
+    "avg_hr": 161.4,
+    "max_hr": 181.0,
+    "relative_effort": 49.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
