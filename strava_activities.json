@@ -2425,6 +2425,22 @@
     "max_hr": 171.0,
     "relative_effort": 68.0,
     "calories": null,
-    "kudos_count": 6
+    "kudos_count": 7
+  },
+  {
+    "id": "21418355218",
+    "name": "Corsa mattutina - F3",
+    "sport_type": "Run",
+    "start_local": "2026-12-21T10:35:39",
+    "distance": 10006.2,
+    "moving_time": 3545,
+    "elevation_gain": 16.0,
+    "avg_speed": 2.823,
+    "avg_cadence": 157.0,
+    "avg_hr": 156.0,
+    "max_hr": 168.0,
+    "relative_effort": 26.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
