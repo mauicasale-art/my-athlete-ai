@@ -2457,6 +2457,22 @@
     "max_hr": 187.0,
     "relative_effort": 73.0,
     "calories": null,
-    "kudos_count": 2
+    "kudos_count": 3
+  },
+  {
+    "id": "21441298669",
+    "name": "Camminata mattutina",
+    "sport_type": "Walk",
+    "start_local": "2026-12-23T10:29:55",
+    "distance": 5005.7,
+    "moving_time": 3461,
+    "elevation_gain": 15.0,
+    "avg_speed": 1.446,
+    "avg_cadence": 115.0,
+    "avg_hr": 101.3,
+    "max_hr": 130.0,
+    "relative_effort": 7.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
