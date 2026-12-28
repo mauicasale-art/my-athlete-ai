@@ -2506,5 +2506,37 @@
     "relative_effort": 44.0,
     "calories": null,
     "kudos_count": 6
+  },
+  {
+    "id": "21493985796",
+    "name": "Corsa mattutina - F4",
+    "sport_type": "Run",
+    "start_local": "2026-12-28T09:28:32",
+    "distance": 13112.9,
+    "moving_time": 4364,
+    "elevation_gain": 34.0,
+    "avg_speed": 3.005,
+    "avg_cadence": 158.0,
+    "avg_hr": 153.0,
+    "max_hr": 177.0,
+    "relative_effort": 24.0,
+    "calories": null,
+    "kudos_count": 0
+  },
+  {
+    "id": "21494623078",
+    "name": "Allenamento con i pesi all’ora di pranzo",
+    "sport_type": "WeightTraining",
+    "start_local": "2026-12-28T11:08:21",
+    "distance": 0.0,
+    "moving_time": 1893,
+    "elevation_gain": 0,
+    "avg_speed": 0.0,
+    "avg_cadence": null,
+    "avg_hr": 116.7,
+    "max_hr": 146.0,
+    "relative_effort": 5.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
