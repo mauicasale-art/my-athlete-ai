@@ -2521,7 +2521,7 @@
     "max_hr": 177.0,
     "relative_effort": 24.0,
     "calories": null,
-    "kudos_count": 2
+    "kudos_count": 4
   },
   {
     "id": "21494623078",
@@ -2538,5 +2538,21 @@
     "relative_effort": 5.0,
     "calories": null,
     "kudos_count": 1
+  },
+  {
+    "id": "21506561808",
+    "name": "Corsa mattutina - Q4.1",
+    "sport_type": "Run",
+    "start_local": "2026-12-29T09:45:41",
+    "distance": 15120.4,
+    "moving_time": 4474,
+    "elevation_gain": 33.0,
+    "avg_speed": 3.38,
+    "avg_cadence": 162.0,
+    "avg_hr": 165.6,
+    "max_hr": 178.0,
+    "relative_effort": 77.0,
+    "calories": null,
+    "kudos_count": 3
   }
 ]

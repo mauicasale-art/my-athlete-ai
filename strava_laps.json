@@ -12118,5 +12118,126 @@
       "dist_m": 14,
       "elapsed_s": 15
     }
+  ],
+  "21506561808": [
+    {
+      "pace_s": 336,
+      "cadence_spm": 159,
+      "hr": 148.4,
+      "dist_m": 1000,
+      "elapsed_s": 336
+    },
+    {
+      "pace_s": 329,
+      "cadence_spm": 161,
+      "hr": 153.8,
+      "dist_m": 1000,
+      "elapsed_s": 329
+    },
+    {
+      "pace_s": 336,
+      "cadence_spm": 160,
+      "hr": 155.4,
+      "dist_m": 1000,
+      "elapsed_s": 336
+    },
+    {
+      "pace_s": 581,
+      "cadence_spm": 122,
+      "hr": 139.3,
+      "dist_m": 103,
+      "elapsed_s": 59
+    },
+    {
+      "pace_s": 261,
+      "cadence_spm": 167,
+      "hr": 167.4,
+      "dist_m": 1000,
+      "elapsed_s": 261
+    },
+    {
+      "pace_s": 291,
+      "cadence_spm": 163,
+      "hr": 169.6,
+      "dist_m": 1000,
+      "elapsed_s": 291
+    },
+    {
+      "pace_s": 264,
+      "cadence_spm": 167,
+      "hr": 175.5,
+      "dist_m": 1000,
+      "elapsed_s": 264
+    },
+    {
+      "pace_s": 291,
+      "cadence_spm": 161,
+      "hr": 172.6,
+      "dist_m": 1000,
+      "elapsed_s": 291
+    },
+    {
+      "pace_s": 263,
+      "cadence_spm": 165,
+      "hr": 175.2,
+      "dist_m": 1000,
+      "elapsed_s": 263
+    },
+    {
+      "pace_s": 288,
+      "cadence_spm": 161,
+      "hr": 171.1,
+      "dist_m": 1000,
+      "elapsed_s": 288
+    },
+    {
+      "pace_s": 263,
+      "cadence_spm": 166,
+      "hr": 174.8,
+      "dist_m": 1000,
+      "elapsed_s": 263
+    },
+    {
+      "pace_s": 287,
+      "cadence_spm": 162,
+      "hr": 172.2,
+      "dist_m": 1000,
+      "elapsed_s": 287
+    },
+    {
+      "pace_s": 262,
+      "cadence_spm": 166,
+      "hr": 174.9,
+      "dist_m": 1000,
+      "elapsed_s": 262
+    },
+    {
+      "pace_s": 284,
+      "cadence_spm": 162,
+      "hr": 171.2,
+      "dist_m": 1000,
+      "elapsed_s": 284
+    },
+    {
+      "pace_s": 328,
+      "cadence_spm": 160,
+      "hr": 160.9,
+      "dist_m": 1000,
+      "elapsed_s": 328
+    },
+    {
+      "pace_s": 324,
+      "cadence_spm": 161,
+      "hr": 157.5,
+      "dist_m": 1000,
+      "elapsed_s": 324
+    },
+    {
+      "pace_s": 292,
+      "cadence_spm": 160,
+      "hr": 152.0,
+      "dist_m": 17,
+      "elapsed_s": 5
+    }
   ]
 }
