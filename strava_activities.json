@@ -2553,6 +2553,22 @@
     "max_hr": 178.0,
     "relative_effort": 77.0,
     "calories": null,
-    "kudos_count": 3
+    "kudos_count": 6
+  },
+  {
+    "id": "21513265092",
+    "name": "Allenamento con i pesi serale",
+    "sport_type": "WeightTraining",
+    "start_local": "2026-12-29T19:07:38",
+    "distance": 0.0,
+    "moving_time": 1666,
+    "elevation_gain": 0,
+    "avg_speed": 0.0,
+    "avg_cadence": null,
+    "avg_hr": 113.4,
+    "max_hr": 165.0,
+    "relative_effort": 4.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
