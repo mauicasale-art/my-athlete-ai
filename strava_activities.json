@@ -2570,5 +2570,21 @@
     "relative_effort": 4.0,
     "calories": null,
     "kudos_count": 1
+  },
+  {
+    "id": "21519495346",
+    "name": "Sessione di trail running con Carletta 🐾",
+    "sport_type": "TrailRun",
+    "start_local": "2026-12-30T10:22:03",
+    "distance": 7013.2,
+    "moving_time": 2539,
+    "elevation_gain": 16.0,
+    "avg_speed": 2.762,
+    "avg_cadence": 156.8,
+    "avg_hr": 151.9,
+    "max_hr": 165.0,
+    "relative_effort": 13.0,
+    "calories": null,
+    "kudos_count": 1
   }
 ]
