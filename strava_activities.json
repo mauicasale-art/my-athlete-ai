@@ -2586,5 +2586,21 @@
     "relative_effort": 13.0,
     "calories": null,
     "kudos_count": 2
+  },
+  {
+    "id": "21548140962",
+    "name": "Corsa serale - Q4.2",
+    "sport_type": "Run",
+    "start_local": "2027-01-01T18:35:23",
+    "distance": 12591.5,
+    "moving_time": 4043,
+    "elevation_gain": 35.0,
+    "avg_speed": 3.114,
+    "avg_cadence": 155.6,
+    "avg_hr": 159.1,
+    "max_hr": 188.0,
+    "relative_effort": 54.0,
+    "calories": null,
+    "kudos_count": 0
   }
 ]
